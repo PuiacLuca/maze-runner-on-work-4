@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1779864589 source:c:\users\elev\desktop\puiac\maze runner\main.cpp
+	<iostream>
+	<fstream>
+	<thread>
+	<chrono>
+	<cmath>
+
